@@ -1,5 +1,5 @@
 # HARPIA-VISION VOYNITCH KARDASHEV II — API Manual & Zero-Math Auditor
-https://harpia.cloud-ip.cc/api/sphy_naves_v1/
+
 This repository brings together the technical manual-article in **IEEEtran** format (in both Portuguese and English) along with the **Zero-Math** auditor script (`auditor_zero_math_json_hdf5_v1.py`), designed to prove that processed and exported data match the original **LIGO** data identically.
 
 ## Repository Contents
@@ -24,3 +24,4 @@ Refer to **`Manual_IEEE.pdf`** (PT) or **`Manual_IEEE_en.pdf`** (EN) for full de
 **Deywe Okabe**
 
 *Harpia Quantum* · *Black Swan Research*
+https://harpia.cloud-ip.cc/api/sphy_naves_v1/
